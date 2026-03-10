@@ -78,6 +78,9 @@ qa-api-testing-collection/
 ├─ README.md (this file)
 │
 ├─ 01-api-testing-fundamentals/
+│   ├─ api-testing-mindset.md
+│   ├─ test-design-techniques.md
+│   ├─ common-api-defects.md
 │   ├─ http-methods.md
 │   ├─ status-codes.md
 │   └─ api-test-strategy.md
@@ -155,31 +158,54 @@ qa-api-testing-collection/
 
 ## 🚀 Getting Started
 
-### 1. Explore Fundamentals
-Start with [01-api-testing-fundamentals/](./01-api-testing-fundamentals/) to understand:
+### 1. Develop QA Mindset
+Start with [api-testing-mindset.md](./01-api-testing-fundamentals/api-testing-mindset.md) to understand:
+- Why defensive testing mindset matters
+- Common testing traps to avoid
+- How to shift from "does it work?" to "how does it fail?"
+
+### 2. Learn Test Design Techniques
+Read [test-design-techniques.md](./01-api-testing-fundamentals/test-design-techniques.md) to master:
+- Boundary Value Analysis (BVA)
+- Equivalence Partitioning (EP)
+- Decision Table Testing
+- State Transition Testing
+- Error Guessing
+- Risk-Based Testing
+
+### 3. Explore Fundamentals
+Study [01-api-testing-fundamentals/](./01-api-testing-fundamentals/) to understand:
 - HTTP methods and their usage
 - Status codes and their meaning
 - API testing strategy and approach
 
-### 2. Review Test Scenarios
+### 4. Know Common API Defects
+Reference [common-api-defects.md](./01-api-testing-fundamentals/common-api-defects.md) to identify:
+- Validation defects
+- Authorization vulnerabilities
+- Data consistency issues
+- Business logic errors
+- Common pitfalls to catch
+
+### 5. Review Test Scenarios
 Check [03-test-scenarios/](./03-test-scenarios/) for real-world examples:
 - Authentication flows
 - CRUD operations
 - Error handling
 
-### 3. Understand Negative Testing
+### 6. Understand Negative Testing
 Study [04-negative-testing/](./04-negative-testing/) to learn how to:
-- Test invalid inputs
+- Test invalid inputs systematically
 - Validate error responses
-- Ensure data integrity
+- Ensure data integrity with edge cases
 
-### 4. Database Validation
+### 7. Database Validation
 Review [05-data-validation/](./05-data-validation/) for:
 - API to database consistency checks
 - Response schema validation
 - Data consistency verification
 
-### 5. Automation
+### 8. Execute & Automate
 See [06-automation/](./06-automation/) for:
 - Postman collection execution
 - Newman runner setup
@@ -187,7 +213,40 @@ See [06-automation/](./06-automation/) for:
 
 ---
 
-## 📊 What QA Skills This Demonstrates
+## � Knowledge Base Layers
+
+This repository follows a **three-layer knowledge structure** that mirrors professional QA training:
+
+### Layer 1️⃣: Concept (Mindset & Foundation)
+Learn *why* and *how* to think like a QA engineer:
+- API Testing Mindset — shift from "does it work?" to "how can it fail?"
+- Test Design Techniques — systematic approaches to test case creation
+- Common API Defects — recognize and prevent real-world bugs
+
+### Layer 2️⃣: Strategy (Practical Understanding)
+Apply concepts to real scenarios:
+- HTTP Methods, Status Codes, API Testing Strategy
+- Test scenarios covering authentication, CRUD, error handling
+- Negative testing and edge case strategies
+
+### Layer 3️⃣: Execution (Hands-On Practice)
+Build and run actual tests:
+- Postman collections for testing coverage
+- API-to-database validation examples
+- Automation scripts and CI/CD integration
+
+---
+
+## What Makes This a Knowledge Repository
+
+Unlike typical API test collections, this repo emphasizes **QA thinking**:
+
+✅ **Not just scripts** — includes QA methodology and decision frameworks  
+✅ **Not just examples** — backed by testing principles and techniques  
+✅ **Not just happy paths** — covers edge cases, defects, and failure scenarios  
+✅ **Scalable knowledge** — techniques apply to any API project  
+
+This structure demonstrates that you understand QA as a discipline, not just a tooling skill.
 
 ✅ **API Testing Proficiency**
 - Understanding of REST principles
